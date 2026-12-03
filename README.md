@@ -1,4 +1,4 @@
-# Cybeezy — TCP Port Scan Detector
+# TCP Port Scan Detector
 
 A Python script that captures live TCP traffic, then analyzes it for port scan activity and failed connection attempts.
 
